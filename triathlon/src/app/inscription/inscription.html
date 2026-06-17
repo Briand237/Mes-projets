@@ -1,0 +1,200 @@
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+  <!-- NAVBAR -->
+  <header class="bg-white shadow-md fixed w-full z-50 top-0">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <img src="/assets/logo.jpg" alt="logo" class="w-20 rounded-full shadow-lg" />
+      <nav>
+        <ul class="flex flex-wrap justify-center md:justify-start space-x-4 md:space-x-6 font-semibold uppercase text-sm">
+          <li><a href="/home2" class="hover:text-blue-600">Accueil</a></li>
+          <li><a href="/evenement" class="hover:text-blue-600">Evénement</a></li>
+          <li><a href="/athlete" class="hover:text-blue-600">Athlète</a></li>
+          <li><a href="/inscription" class="text-blue-700 font-bold">Inscription</a></li>
+          <li><a href="/sport" class="hover:text-blue-600">Sport</a></li>
+          <li><a href="/plus" class="hover:text-blue-600">Plus</a></li>
+          <li><a href="/apropos" class="hover:text-blue-600">Apropos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ESPACE POUR NAVBAR FIXE -->
+  <div class="pt-28"></div>
+
+  <!-- SECTION FORMULAIRE -->
+  <main class="mt-10">
+
+    <h1 class="text-center text-3xl font-bold mb-6 uppercase">
+      Page d’inscription au triathlon du Cameroun
+    </h1>
+
+    <!-- FORMULAIRE -->
+    <section class="bg-white border border-blue-500 rounded-2xl shadow overflow-hidden relative max-w-2xl mx-auto px-6 py-12">
+
+      <!-- Background étendu jusqu'à "Ville / région" -->
+      <div class="absolute top-0 left-0 right-0 rounded-t-2xl"
+           style="background-image: url('/assets/image13 (2).jpg');
+                  background-size: cover;
+                  background-position: center;
+                  opacity: 0.25;
+                  height: 350px; /* ajuster pour atteindre Ville / région */
+                  z-index: 0;">
+      </div>
+
+      <!-- Overlay bleu clair semi-transparent -->
+      <div class="absolute inset-0 bg-blue-100/30 rounded-2xl pointer-events-none z-10"></div>
+
+      <!-- Contenu formulaire -->
+      <div class="relative z-20">
+
+        <!-- Ruban titre séparé -->
+        <div class="relative -mt-6 flex justify-center mb-6">
+          <span class="bg-white text-gray-800 font-semibold text-base rounded-full px-5 py-2 shadow-lg inline-flex items-center border border-gray-300">
+            👤 Informations personnelles
+          </span>
+        </div>
+
+        <form class="text-[15px] space-y-4">
+
+          <!-- Nom complet -->
+          <div class="border-b border-dotted border-gray-400 pb-2">
+            <label class="block font-medium">Nom complet :</label>
+            <input type="text" class="w-full mt-1 border-none focus:ring-0" placeholder="------" />
+          </div>
+
+          <!-- Date de naissance -->
+          <div class="border-b border-dotted border-gray-400 pb-2">
+            <label class="block font-medium">Date de naissance :</label>
+            <input type="date" class="mt-1 border-none focus:ring-0"/>
+          </div>
+
+          <!-- Sexe -->
+          <div class="border-b border-dotted border-gray-400 pb-2">
+            <span class="block font-medium">Sexe :</span>
+            <div class="mt-1 space-x-6">
+              <label><input type="radio" name="sexe" class="mr-1"> Masculin</label>
+              <label><input type="radio" name="sexe" class="mr-1"> Féminin</label>
+            </div>
+          </div>
+
+          <!-- Nationalité -->
+          <div class="border-b border-dotted border-gray-400 pb-2">
+            <label class="block font-medium">Nationalité :</label>
+            <select class="mt-1 border border-gray-300 rounded px-2 py-1 w-full focus:ring-0">
+              <option value="">Sélectionner…</option>
+              <option value="cm">Cameroun</option>
+              <option value="fr">France</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+
+          <!-- Ruban section Coordonnées -->
+          <div class="flex justify-center my-6">
+            <span class="bg-white text-gray-800 font-semibold rounded-full px-4 py-1 shadow border border-gray-300">
+              📧 Coordonnées
+            </span>
+          </div>
+
+          <!-- Coordonnées -->
+          <div class="border-b border-dotted border-gray-400 pb-2">
+            <label class="block font-medium">Adresse e-mail :</label>
+            <input type="email" class="w-full mt-1 border-none focus:ring-0" placeholder="------"/>
+          </div>
+
+          <div class="border-b border-dotted border-gray-400 pb-2">
+            <label class="block font-medium">Numéro téléphone :</label>
+            <input type="tel" class="w-full mt-1 border-none focus:ring-0" placeholder="------"/>
+          </div>
+
+          <div class="border-b border-dotted border-gray-400 pb-2">
+            <label class="block font-medium">Ville / région :</label>
+            <input type="text" class="w-full mt-1 border-none focus:ring-0" placeholder="------"/>
+          </div>
+
+          <!-- Ruban section Détails sportifs -->
+          <div class="flex justify-center my-6">
+            <span class="bg-white text-gray-800 font-semibold rounded-full px-4 py-1 shadow border border-gray-300">
+              🏅 Détails sportifs
+            </span>
+          </div>
+
+          <!-- Catégorie -->
+          <div class="border-b border-dotted border-gray-400 pb-2">
+            <span class="block font-medium">Catégorie :</span>
+            <div class="mt-1 space-y-1">
+              <label class="block"><input type="checkbox" class="mr-1"> Junior moins de 18 ans</label>
+              <label class="block"><input type="checkbox" class="mr-1"> Sénior 18 à 39 ans</label>
+              <label class="block"><input type="checkbox" class="mr-1"> Vétéran 40 ans et plus</label>
+            </div>
+          </div>
+
+          <!-- Niveau -->
+          <div class="border-b border-dotted border-gray-400 pb-2">
+            <span class="block font-medium">Niveau :</span>
+            <div class="mt-1 space-y-1">
+              <label class="block"><input type="checkbox" class="mr-1"> Débutant</label>
+              <label class="block"><input type="checkbox" class="mr-1"> Intermédiaire</label>
+              <label class="block"><input type="checkbox" class="mr-1"> Elite</label>
+            </div>
+          </div>
+
+          <!-- Épreuves -->
+          <div class="border-b border-dotted border-gray-400 pb-2">
+            <span class="block font-medium">Épreuves choisies :</span>
+            <div class="mt-1 space-x-4">
+              <label><input type="checkbox" class="mr-1"> Natation</label>
+              <label><input type="checkbox" class="mr-1"> Cyclisme</label>
+              <label><input type="checkbox" class="mr-1"> Course à pied</label>
+            </div>
+          </div>
+
+          <!-- Pièces à fournir -->
+          <div class="border-b border-dotted border-gray-400 pb-2">
+            <span class="block font-medium">Pièces à fournir :</span>
+            <div class="mt-1 space-y-1">
+              <label class="block"><input type="checkbox" class="mr-1"> Photocopie de la CNI ou passeport</label>
+              <label class="block"><input type="checkbox" class="mr-1"> Certificat médical (-3 mois)</label>
+              <label class="block"><input type="checkbox" class="mr-1"> Photo d’identité</label>
+            </div>
+          </div>
+
+          <!-- Paiement -->
+          <div class="border-b border-dotted border-gray-400 pb-2">
+            <span class="block font-medium">Moyens de paiement :</span>
+            <select class="mt-1 border border-gray-300 rounded px-2 py-1 w-full focus:ring-0">
+              <option value="">Sélectionner…</option>
+              <option value="orange">Orange Money</option>
+              <option value="mtn">MTN Mobile Money</option>
+              <option value="cash">Espèces</option>
+            </select>
+          </div>
+
+          <!-- Bouton -->
+          <div class="text-center pt-4">
+            <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-6 py-3 rounded-full">
+              S’inscrire maintenant
+            </button>
+          </div>
+
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-8 text-gray-800 mt-10">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between">
+      <div class="flex items-center space-x-2 mb-4 md:mb-0">
+        <img src="/assets/logo.jpg" alt="Logo TriPower CM" class="h-12 w-auto">
+        <span class="font-semibold text-lg">TRIPOWER CM</span>
+      </div>
+      <p class="italic text-center md:text-right">« Triathlon pour un Cameroun meilleur »</p>
+    </div>
+  </footer>
+
+  <!-- COPYRIGHT -->
+  <div class="bg-blue-400 text-black text-center py-4">
+    © 2025 triathlon cameroun. Tous droits réservés.
+  </div>
+
+</body>

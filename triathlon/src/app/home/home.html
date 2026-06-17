@@ -1,0 +1,30 @@
+<div class="flex flex-col justify-between min-h-screen bg-gradient-to-br from-green-400 to-green-600 text-white p-6 font-sans">
+  <!-- Header -->
+  <div class="flex justify-between items-center">
+    <img src="assets/logo.jpg" alt="logo" class="w-20 rounded-full shadow-lg" />
+    <div class="flex space-x-4 text-xl">
+      <i class="fas fa-bell hover:text-yellow-400 cursor-pointer"></i>
+      <i class="fas fa-user hover:text-yellow-400 cursor-pointer"></i>
+    </div>
+  </div>
+
+  <!-- Titre -->
+  <h1 class="text-5xl font-extrabold tracking-widest uppercase drop-shadow-md text-center mt-6">
+    BIENVENUE
+  </h1>
+
+  <!-- Image centrale -->
+  <div class="flex justify-center">
+    <img src="assets/ngo1.png" alt="ngo1" class="max-w-[85%] rounded-2xl shadow-2xl transition-transform duration-500 hover:scale-90" />
+  </div>
+
+  <!-- Boutons -->
+  <div class="flex gap-x-80 mt-6">
+    <button class="flex-1 py-3 rounded-full font-semibold text-black bg-white shadow-md hover:bg-yellow-400 hover:text-black transition">
+      Fermer
+    </button>
+    <button (click)="home2()" class="flex-1 py-3 rounded-full font-semibold text-black bg-white shadow-md hover:bg-yellow-400 hover:text-black transition">
+     Suivant 
+    </button>
+  </div>
+</div>

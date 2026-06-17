@@ -1,0 +1,259 @@
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+    <!-- Navbar -->
+    <header class="bg-white shadow-md fixed w-full z-50 top-0">
+      <div class="container mx-auto px-6 py-4">
+        <!-- Logo et menu -->
+        <div class="flex justify-between items-center mb-4">
+          <img src="assets/logo.jpg" alt="logo" class="w-20 rounded-full shadow-lg" />
+          <nav>
+            <ul class="flex flex-wrap justify-center md:justify-start space-x-4 md:space-x-6 font-semibold uppercase text-sm">
+                <li><a href="/home2" class="text-blue-700 font-bold">Accueil</a></li>
+                <li><a href="/evenement" class="hover:text-blue-600">Evénement</a></li>
+                <li><a href="/athlete" class="hover:text-blue-600">Athlètes</a></li>
+                <li><a href="/inscription" class="hover:text-blue-600">Inscription</a></li>
+                <li><a href="/sport" class="hover:text-blue-600">Sport</a></li>
+                <li><a href="/plus" class="hover:text-blue-600">Plus</a></li>
+                <li><a href="/apropos" class="hover:text-blue-600">Apropos</a></li>
+                
+            </ul>
+          </nav>
+        </div>
+  
+        <!-- Barre de recherche sous le menu -->
+        <div class="flex justify-center mt-2">
+          <div class="relative w-full max-w-md md:max-w-xl">
+            <input
+              type="text"
+              placeholder="Rechercher..."
+              class="w-full pl-40 pr-4 py-2 rounded-full border border-gray-300 bg-white text-gray-700 placeholder-gray-400 shadow-sm focus:outline-none focus:ring-2 focus:ring-green-400 focus:border-transparent transition duration-200"
+            />
+            <div class="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 md:h-6 md:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1110.5 3a7.5 7.5 0 016.15 13.65z" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+  
+    <!-- Début du contenu -->
+    <div class="pt-[160px] md:pt-[120px]">
+  
+      <!-- Section Hero -->
+      <section class="text-center bg-white pb-10 py-20">
+        <h1 class="text-4xl font-bold uppercase text-blue-700">TRIPOWER-CM LE MOTEUR DU TRIATHLON AU CAMEROUN</h1>
+        <br>
+        <p class="mt-2 text-2xl font-semibold text-gray-600">Tous unis pour un Cameroun plus fort</p>
+  
+       <!-- Carousel Hero compact sans scrollbar -->
+<div class="relative w-full max-w-3xl mx-auto mt-6">
+
+    <!-- Images scrollables -->
+    <div id="carousel" class="flex overflow-hidden snap-x snap-mandatory space-x-4">
+      <img src="assets/image1.jpg" class="w-64 h-40 object-cover rounded-lg shadow-md flex-shrink-0 snap-center" alt="Image 1">
+      <img src="assets/image2.png" class="w-64 h-40 object-cover rounded-lg shadow-md flex-shrink-0 snap-center" alt="Image 2">
+      <img src="assets/image3.png" class="w-64 h-40 object-cover rounded-lg shadow-md flex-shrink-0 snap-center" alt="Image 3">
+      <img src="assets/image4.jpg" class="w-64 h-40 object-cover rounded-lg shadow-md flex-shrink-0 snap-center" alt="Image 4">
+      <img src="assets/image5.jpg" class="w-64 h-40 object-cover rounded-lg shadow-md flex-shrink-0 snap-center" alt="Image 5">
+      <img src="assets/image6.jpg" class="w-64 h-40 object-cover rounded-lg shadow-md flex-shrink-0 snap-center" alt="Image 6">
+    </div>
+  
+    <!-- Dots -->
+    <div id="dots" class="flex justify-center mt-4 space-x-2">
+      <span class="w-3 h-3 bg-green-500 rounded-full"></span>
+      <span class="w-3 h-3 bg-gray-400 rounded-full"></span>
+      <span class="w-3 h-3 bg-gray-400 rounded-full"></span>
+      <span class="w-3 h-3 bg-gray-400 rounded-full"></span>
+      <span class="w-3 h-3 bg-gray-400 rounded-full"></span>
+      <span class="w-3 h-3 bg-gray-400 rounded-full"></span>
+    </div>
+  </div>
+  
+  <script>
+    const carousel = document.getElementById('carousel');
+    const dots = document.getElementById('dots').children;
+    const total = carousel.children.length;
+    let currentIndex = 0;
+  
+    function updateDots() {
+      for (let i = 0; i < dots.length; i++) {
+        dots[i].classList.toggle('bg-gray-700', i === currentIndex);
+        dots[i].classList.toggle('bg-gray-400', i !== currentIndex);
+      }
+    }
+  
+    function scrollToIndex(index) {
+      carousel.children[index].scrollIntoView({behavior: 'smooth', inline: 'center'});
+      currentIndex = index;
+      updateDots();
+    }
+  
+    // Auto-scroll toutes les 3 secondes
+    setInterval(() => {
+      currentIndex = (currentIndex + 1) % total;
+      scrollToIndex(currentIndex);
+    }, 3000);
+  
+    updateDots();
+  </script>
+  
+        <p class="mt-6 italic text-2xl text-black">
+          Unis par l’effort, portés par la passion – Le triathlon camerounais à l’honneur
+        </p>
+      </section>
+  
+   <!-- Section Élites -->
+<section class="py-12 bg-gray-50 bg-[url('assets/image13.jpg')] bg-cover bg-center bg-no-repeat">
+    <div class="container mx-auto text-center bg-white/70 p-6 rounded-lg">
+      <h2 class="text-4xl font-bold text-blue-700 mb-10">Les élites du triathlon au Cameroun</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Athlète 1 -->
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+          <img src="assets/image10.jpg" class="w-full object-cover h-60" alt="Athlète 1">
+          <div class="p-2">
+            <h3 class="font-bold text-lg">Athlète 1</h3>
+            <p class="text-sm text-gray-600">
+              IDRISSA ADAM remporte sa première continentale, du bronze au relais en 2004 dans le 400m
+            </p>
+          </div>
+        </div>
+  
+        <!-- Athlète 2 -->
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+          <img src="assets/image 8.jpg" class="w-full h-60 object-cover" alt="Athlète 2">
+          <div class="p-4">
+            <h3 class="font-bold text-lg">Athlète 2</h3>
+            <p class="text-sm text-gray-600">
+              ERIC MBATCHA remporte l'édition 2019 de la course de l'espoir
+            </p>
+          </div>
+        </div>
+  
+        <!-- Athlète 3 -->
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+          <img src="assets/image11.jpg" class="w-full h-60 object-cover" alt="Athlète 3">
+          <div class="p-4">
+            <h3 class="font-bold text-lg">Athlète 3</h3>
+            <p class="text-sm text-gray-600">
+              EMMANUEL ESSEME qualifié pour les démi finale du 100m en 2024
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+    <!-- Section infos utiles -->
+    <section class="max-w-6xl mx-auto py-20">
+      <h2 class="text-center text-blue-500 font-semibold text-3xl mb-8 uppercase">
+        Informations utiles pour les athlètes
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-xl shadow-md text-center">
+          <p class="mb-4">Information sur historique du triathlon au Cameroun</p>
+          <div class="bg-blue-100 p-3 rounded-full w-12 h-12 mx-auto flex items-center justify-center">
+            📄
+          </div>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-md text-center">
+          <p class="mb-4">Comment s'inscrire aux jeux du triathlon au Cameroun ?</p>
+          <div class="bg-blue-100 p-3 rounded-full w-12 h-12 mx-auto flex items-center justify-center">
+            📝
+          </div>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-md text-center">
+          <p class="mb-4">Venez découvrir TRI-POWER CM</p>
+          <div class="bg-blue-100 p-3 rounded-full w-12 h-12 mx-auto flex items-center justify-center">
+            🌍
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <!-- Section inscription -->
+    <section class="bg-blue-400 text-white py-12">
+      <div class="max-w-6xl mx-auto px-6">
+        
+        <!-- barre contact + icônes -->
+        <div class="flex justify-end space-x-4 mb-6">
+          <span>📞</span>
+          <span>✉</span>
+          <span>💬</span>
+          <span>🔍</span>
+        </div>
+  
+        <!-- Inscription -->
+        <h2 class="text-2xl font-semibold mb-4">Inscrivez-vous</h2>
+        <div class="flex flex-col md:flex-row items-center gap-3 mb-10">
+          <input type="email" placeholder="Entrez votre adresse e-mail" class="flex-1 p-3 rounded text-black w-full">
+          <button class="bg-white text-blue-500 font-semibold px-6 py-3 rounded w-full md:w-auto">
+            S’abonner
+          </button>
+        </div>
+  
+        <!-- Catégories -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-black">
+          <div class="bg-white p-5 rounded-lg shadow">
+            <h3 class="font-semibold mb-3 text-blue-500">Athlète</h3>
+            <ul class="space-y-1 text-sm">
+              <li>Historique triathlète Cameroun</li>
+              <li>Centres de formation</li>
+              <li>Club</li>
+            </ul>
+          </div>
+          <div class="bg-white p-5 rounded-lg shadow">
+            <h3 class="font-semibold mb-3 text-blue-500">Sport</h3>
+            <ul class="space-y-1 text-sm">
+              <li>Discipline</li>
+              <li>Triathlon</li>
+              <li>Duathlon</li>
+              <li>Aquathlon</li>
+              <li>Règle</li>
+            </ul>
+          </div>
+          <div class="bg-white p-5 rounded-lg shadow">
+            <h3 class="font-semibold mb-3 text-blue-500">Plus</h3>
+            <ul class="space-y-1 text-sm">
+              <li>Emplois</li>
+              <li>Durabilité</li>
+              <li>Politique de protection</li>
+              <li>Lutte contre le harcèlement</li>
+              <li>Document</li>
+            </ul>
+          </div>
+          <div class="bg-white p-5 rounded-lg shadow">
+            <h3 class="font-semibold mb-3 text-blue-500">Événement</h3>
+            <ul class="space-y-1 text-sm">
+              <li>Tous les événements</li>
+              <li>Événements récents</li>
+              <li>Événements à venir</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+  <!-- Footer -->
+<footer class="py-8 bg-gray-50 text-gray-100">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between">
+      <!-- Logo à gauche -->
+      <div class="flex items-center space-x-2 mb-4 md:mb-0">
+        <img src="assets/logo.jpg" alt="Logo TriPower CM" class="h-12 w-auto">
+        <span class="font-semibold text-white text-lg">TRIPOWER CM</span>
+      </div>
+      <!-- Texte à droite -->
+      <p class="italic text-black text-center md:text-right">
+        « Triathlon pour un Cameroun meilleur »
+      </p>
+    </div>
+  </footer>
+
+<!-- Bloc copyright -->
+<div class="bg-blue-400 text-black text-center py-4">
+  © 2025 triathlon cameroun. Tous droits réservés.
+</div>
+ 
+  
